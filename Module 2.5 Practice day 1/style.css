@@ -1,0 +1,279 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-image: url(img/background-img.jpg);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    /* text-align: center; */
+    align-items: center;
+    margin: auto;
+    width: 1320px;
+    height: 160px;
+    /* background-color: blanchedalmond; */
+}
+
+nav .nav-logo {
+    width: 80px;
+}
+
+nav .menu-continer {
+    display: flex;
+    gap: 80px;
+    margin-right: 100px;
+}
+
+a {
+    text-decoration: none;
+    color: #FB9D5C;
+
+
+}
+
+li {
+    size: 50px;
+    list-style: none;
+}
+
+.header-banner {
+    display: flex;
+    justify-content: space-between;
+    height: 590px;
+    /* background-color: beige; */
+}
+
+.header-banner .banner-left {
+    margin: auto;
+}
+
+.header-banner .banner-right {
+    margin: auto;
+    /* margin-bottom: 100px; */
+}
+
+.header-banner .banner-right .gurd-man-img {
+    /* margin-bottom: 1000px; */
+    width: 430px;
+    height: 590px;
+    /* margin-left: 100; */
+}
+
+.header-banner .left-banner-we-provide {
+    /* line-height: 26; */
+    color: #FB9D5C;
+}
+
+.header-banner .left-banner-h1 {
+    color: white;
+    margin-top: 8px;
+    font-style: italic;
+}
+
+.header-banner .left-banner-button {
+    /* color: black; */
+    background-color: #FB9D5C;
+    width: 100px;
+    height: 38px;
+    margin-top: 8px;
+}
+
+.header-banner .left-banner-button .left-btn-txt {
+    color: black;
+}
+
+.logo-continer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin:  auto; */
+    gap: 50px;
+    /* width: 1320px; */
+}
+
+.line-br-img {
+    /* font-size: 100px;
+     */
+    width: 150px;
+    margin-top: 15px;
+}
+
+.service-continer-top {
+    display: block;
+    justify-content: center;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.all-service-card {
+    width: 356px;
+    height: 280px;
+    /* background-color: #FB9D5C; */
+    margin-top: 10px;
+    border: 1px solid #A5A1A1;
+    text-align: center;
+    background-color: #bdb2b2;
+}
+
+.service-continer .service-card {
+    width: 1320;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    margin: 0 auto;
+    margin-top: 30px;
+
+}
+
+.card-logo {
+    font-size: 60px;
+    margin-top: 15px;
+}
+
+.card-header {
+    margin-top: 15px;
+}
+
+.card-content {
+    margin-top: 20px;
+}
+
+.contact-section {
+    margin-top: 80px;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    width: 1320px;
+    /* margin: auto; */
+}
+
+.contact-section .contact-right {
+    width: 660px;
+    margin-left: 80px;
+    /* background-color: red; */
+}
+
+.contact-right .contact-right-h1 {
+    margin-top: 60px;
+}
+
+.contact-right .contact-right-txt1 {
+    margin-top: 30px;
+}
+
+.fa-phone-volume {
+    font-size: 70px;
+    margin-top: 40px;
+    display: inline;
+    color: #FB9D5C;
+}
+
+.contact-right .contact-right-h2 {
+    display: inline;
+}
+
+.contact-right .phone-number {
+    margin-top: 20px;
+
+}
+
+footer {
+    background-color: #151515;
+}
+
+/* .footer-continer{
+    background-color: aqua;
+} */
+
+.footer-security-logo {
+    display: inline;
+    width: 50px;
+}
+
+.footer-security-h3 {
+    display: inline;
+
+
+}
+
+.security-manager {
+    width: 320px;
+    height: 250px;
+    /* text-align: center; */
+}
+
+.footer-content {
+    /* text-align: center; */
+    width: 214px;
+    height: 250px;
+}
+
+.footer-content-connect-us {
+    /* text-align: center; */
+    width: 321px;
+    height: 250px;
+}
+
+.footer-continer {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    gap: 10px;
+    height: 350px;
+}
+
+.footer-email-input {
+    width: 200px;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    background-color: #808080;
+    color: white;
+
+}
+
+.footer-email-input::placeholder {
+    color: #dcc9c9;
+}
+
+.footer-offise-address-header {
+    display: inline;
+}
+
+.footer-office-address-detiels {
+    display: inline;
+}
+
+
+footer h1,
+footer h2,
+footer li,
+footer address,
+footer p {
+    color: #C0BABA;
+}
+
+
+
+footer h3 {
+    color: #FB9D5C;
+}
+
+footer p {
+    margin-top: 10px;
+}
+
+footer .footer-continer .security-manager h3 {
+    margin-top: 10px;
+}
+
+footer .footer-continer .security-manager input {
+    margin-top: 6px;
+}
