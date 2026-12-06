@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Project</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Bootstrap CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar container navbar-expand-lg navbar-light bg-light">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Los Pollos H</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Link</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Dropdown
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                        <button class="btn btn-outline-success" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+        <section class="banner-continer container ">
+            <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="d-flex justify-content-center align-items-center">
+                            <img src="img/chicken1.jpg" class="d-block w-50 banner-img" alt="...">
+                            <h1>Crispy Chicken Tenders</h1>
+                        </div>
+
+                    </div>
+                    <div class="carousel-item">
+                        <div class="d-flex justify-content-center align-items-center">
+                            <img src="img/chicken2.jpg" class="d-block w-50" alt="...">
+                            <h1>Pollos Wings & Seasoned Fries Basket</h1>
+                        </div>
+
+                    </div>
+                    <div class="carousel-item">
+                        <div class="d-flex justify-content-center align-items-center">
+                            <img src="img/chicken3.jpg" class="d-block w-50" alt="...">
+                            <h1>Crispy Strips & Cream Dip</h1>
+                        </div>
+
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+
+        </section>
+    </header>
+    <main>
+        <section class="service-container container mt-5 p-5">
+            <h1 class="text-center text-danger">Our Menus</h1>
+            <div class="row d-flex gap-3 justify-content-center pt-3">
+                <div class="card col-md-4 col-lg-3 col-sm-12" style="width: 18rem; ">
+                    <img src="img/burger.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Pollos Crispy Chicken Burger</h5>
+                        <p class="card-text">Crunchy golden fried chicken fillet topped with melted cheddar, fresh
+                            lettuce, and spicy mayo on a toasted brioche bun.</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                    </div>
+                </div>
+                <div class="card col-md-4 col-lg-3 col-sm-12" style="width: 18rem;">
+                    <img src="img/Popcorn.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Golden Popcorn Chicken Cup</h5>
+                        <p class="card-text">Bite-sized crispy seasoned chicken pieces served hot in a grab-and-go cup
+                            with creamy signature dipping sauce.</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                    </div>
+                </div>
+                <div class="card col-md-4 col-lg-3 col-sm-12" style="width: 18rem;">
+                    <img src="img/Glazed.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Spicy Glazed Buffalo Wings</h5>
+                        <p class="card-text">Juicy fried chicken wings tossed in sweet-and-spicy house glaze, finished
+                            with toasted sesame seeds and fresh scallions..</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                    </div>
+                </div>
+                <div class="card col-md-4 col-lg-3 col-sm-12" style="width: 18rem;">
+                    <img src="img/Hand-breaded.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Pollos Crispy Chicken Wrap</h5>
+                        <p class="card-text">Crispy golden chicken strips wrapped in a warm tortilla with fresh lettuce,
+                            shredded cheese, red onion,creamy herb sauce.</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="contact-us container m-auto">
+            <h1 class="text-center p-5">Contact us</h1>
+            <div class="contact-us-container row d-flex justify-content-center mt-3">
+                <div class="from-container w-50 border border-1 col-8">
+                    <div class="mb-3">
+                        <label for="exampleFormControlInput1" class="form-label">Email address</label>
+                        <input type="email" class="form-control" id="exampleFormControlInput1"
+                            placeholder="name@example.com">
+                    </div>
+                    <div class="mb-3">
+                        <label for="exampleFormControlTextarea1" class="form-label">Example textarea</label>
+                        <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+                    </div>
+
+                    <div class="mb-3 row">
+                        <label for="inputPassword" class="col-sm-2 col-form-label">Password</label>
+                        <div class="col-sm-10">
+                            <input type="password" class="form-control" id="inputPassword">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="formFileLg" class="form-label">Large file input example</label>
+                        <input class="form-control form-control-lg" id="formFileLg" type="file">
+                    </div>
+                </div>
+                <div class="from-img col-4">
+                    <img src="img/Los_Pollos.webp" alt="">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white p-5 d-flex justify-content-around">
+        <div>
+            <li class="list-group-item">Logo</li>
+            <li class="list-group-item">Lorem, ipsum </li>
+            <li class="list-group-item">Logo</li>
+        </div>
+        <div>
+            <li class="list-group-item">Logo</li>
+            <li class="list-group-item">Lorem, ipsum </li>
+            <li class="list-group-item">Logo</li>
+        </div>
+        <div>
+            <li class="list-group-item">Logo</li>
+            <li class="list-group-item">Lorem, ipsum </li>
+            <li class="list-group-item">Logo</li>
+        </div>
+        <form>
+            <fieldset disabled>
+                <legend>Disabled fieldset example</legend>
+                <div class="mb-3">
+                    <label for="disabledTextInput" class="form-label">Disabled input</label>
+                    <input type="text" id="disabledTextInput" class="form-control" placeholder="Disabled input">
+                </div>
+                <div class="mb-3">
+                    <label for="disabledSelect" class="form-label">Disabled select menu</label>
+                    <select id="disabledSelect" class="form-select">
+                        <option>Disabled select</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="disabledFieldsetCheck" disabled>
+                        <label class="form-check-label" for="disabledFieldsetCheck">
+                            Can't check this
+                        </label>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </fieldset>
+        </form>
+    </footer>
+    <hr>
+    <div class="text-center">
+        <small>@Lorem ipsum dolor sit amet consectetur.</small>
+    </div>
+
+
+    <!-- Bootstrap script CDN -->
+    <script src="/bootstrap-5.3.9-dist/js/bootstrap.min.js"></script>
+</body>
+
+</html>
