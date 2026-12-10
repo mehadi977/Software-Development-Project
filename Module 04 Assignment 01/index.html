@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>Portfolio</title>
+</head>
+
+<body class="text-light bg-dark">
+
+    <header>
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg navbar-dark  bg-dark " data-bs-theme="dark">
+            <div class="container-fluid ms-lg-5 ">
+                <div class="navbar-brand  nav_logo">
+                    <img style="width: 80px;" src="img/my-logo-Photoroom.png" alt="">
+                </div>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse  nav_list gap-3" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-3">
+                        <li class="nav-item">
+                            <a class="nav-link " aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#portfolio">Portfolio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#slills">Skills</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">About</a>
+                        </li>
+
+
+                    </ul>
+                    <a href="Resume.pdf" download="resume.pdf" class="btn btn-success "
+                        style="background-color: #0DCAF0;">
+                        Resume <i class="fa-solid fa-download" style="color: black;"></i>
+                    </a>
+                </div>
+            </div>
+
+        </nav>
+
+        <!-- Banner -->
+        <div class="banner-section container mt-5 ">
+            <div class="row align-items-center">
+                <div class="banner-left col-lg-8 col-md-7 col-12  align-items-center ">
+                    <h1 class="name-intro">HI !</h1>
+                    <h1 class="name-intro ms-2">I'M MEHADI HASAN</h1>
+                    <p>
+                        Web Developer | Competitive Programmer | Problem Solver
+                    </p>
+                    <p class="mt-4">
+                        I am an enthusiastic web developer with knowledge of HTML, CSS,JavaScript and Bootstrap. I have
+                        experience
+                        with C++ and Python, and a basic understanding of MySQL. I am also passionate about competitive
+                        programming and problem-solving.
+                    </p>
+                    <div class="contact-logo d-flex align-items-center mt-4 mb-3">
+                        <a target="_blank" href="https://github.com/mehadi977">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a target="_blank" href="https://www.linkedin.com/in/md-mehadi-hasan-3558aa437/">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+                        <a target="_blank" href="https://www.youtube.com/">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                        <a href="Resume.pdf" download="resume.pdf" class="btn btn-success "
+                            style="background-color: #0DCAF0; color:white">
+                            Resume <i class="fa-solid fa-download " style="color: black;"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="banner-right col-lg-4 col-md-5 col-12 ">
+                    <img class=" img-fluid rounded" src="img/mehadi.jpg" alt="">
+                </div>
+
+            </div>
+
+
+
+
+        </div>
+    </header>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio-section container my-5 " id="portfolio">
+        <h1 class="text-center mb-5">Portfolio</h1>
+        <div class="portfolio-one row  border rounded my-5 ">
+            <div class="preject-img col-12  col-lg-6 rounded  ">
+
+                <div id="carouselExampleIndicators" class="carousel slide carousel-dark ">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                            class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="img/project-1-1.png" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/project-1-2.png" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/project-1-3.png" class="d-block w-100" alt="...">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev text-dark" type="button"
+                        data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+
+            </div>
+            <div class="project-txt col-12  col-lg-6 px-4 my-auto mt-3 mt-md-3">
+                <h3 style="color: #0DCAF0;">Hockey’s Sports Club
+                    <a target="_blank" href="https://github.com/mehadi977/project-4-sports-club-website">
+                        <i style="color: #0DCAF0;" class="fa-solid fa-link"></i>
+                    </a>
+                    <a target="_blank" href="https://mehadi977.github.io/project-4-sports-club-website/">
+                        <i style="color: #0DCAF0;" class="fa-solid fa-globe"></i>
+                    </a>
+                </h3>
+                <p>This is a Sports Club website. Users can
+                    explore different sports programs and
+                    register for Football, Hockey and Cricket.
+                    Users can view sports products with ratings,
+                    prices and delivery information.</p>
+                <ul>
+                    <li>User can explore different sports programs and activities.</li>
+                    <li>User can view sports products with prices and ratings.</li>
+                    <li>User can contact the club and register for sports programs.</li>
+                </ul>
+                <div class="mt-4 d-flex flex-wrap gap-3">
+                    <button>HTML</button>
+                    <button>CSS</button>
+                    <button>BOOTSTRAP</button>
+                    <button>JS</button>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="portfolio-two row border mt-5 rounded">
+            <div class="preject-img col-12  col-lg-6 rounded  ">
+
+                <div id="carouselExampleIndicators2" class="carousel slide carousel-dark ">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExampleIndicators2" data-bs-slide-to="0"
+                            class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators2" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators2" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="img/project-2-1.png" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/project-2-2.png" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/project-2-3.png" class="d-block w-100" alt="...">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev text-dark" type="button"
+                        data-bs-target="#carouselExampleIndicators2" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators2"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+
+            </div>
+            <div class="project-txt col-12  col-lg-6 px-4 my-auto mt-3 mt-md-3 ">
+                <h3 style="color: #0DCAF0;">Restaurant Management
+                    <a target="_blank" href="https://github.com/mehadi977/Project-3-Resturent-Management-website">
+                        <i style="color: #0DCAF0;" class="fa-solid fa-link"></i> </a>
+                    <a target="_blank" href="https://mehadi977.github.io/Project-3-Resturent-Management-website/">
+                        <i style="color: #0DCAF0;" class="fa-solid fa-globe"></i> </a>
+                </h3>
+                <p>This is a Restaurant website. Users can
+                    explore different chicken menus and
+                    view delicious food items with images.
+                    Users can contact the restaurant through
+                    the contact form.</p>
+                <ul>
+                    <li>User can explore different food menus and items.</li>
+                    <li>User can view delicious chicken dishes with descriptions.</li>
+                    <li>User can contact the restaurant through the contact form.</li>
+                </ul>
+                <div class="mt-4 d-flex flex-wrap gap-3">
+                    <button>HTML</button>
+                    <button>CSS</button>
+                    <button>BOOTSTRAP</button>
+                    <button>JS</button>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Skill Section -->
+    <section class="skill-and-educatin-section container mt-5 " id="slills">
+        <div class="row">
+
+            <div class="skill-section col-lg-6 col-12">
+                <div class="expertise my-4">
+                    <h4>Expertise:</h4>
+                    <div class="my-2 d-flex flex-wrap gap-3 ms-4">
+                        <button class="btn btn-primary">C++</button>
+                        <button class="btn btn-primary">Python</button>
+                        <button class="btn btn-primary">DSA</button>
+                        <button class="btn btn-primary">HTML</button>
+                        <button class="btn btn-primary">CSS</button>
+                        <button class="btn btn-primary">Bootstrap</button>
+                        <button class="btn btn-primary">JavaScript</button>
+                    </div>
+
+                </div>
+                <div class="comfortable my-4">
+                    <h4>Comfortable: </h4>
+                    <div class="my-2 d-flex flex-wrap gap-3 ms-4">
+                        <button class="btn btn-primary">OOP</button>
+                        <button class="btn btn-primary">MySQL</button>
+                        <button class="btn btn-primary">C</button>
+                        <button class="btn btn-primary">SQL</button>
+                        <button class="btn btn-primary">Java</button>
+                        <button class="btn btn-primary">Node.js</button>
+                    </div>
+
+
+
+                </div>
+                <div class="familiar my-4">
+                    <h4>Familiar: </h4>
+                    <div class="my-2 d-flex flex-wrap gap-3 ms-4">
+                        <button class="btn btn-primary">AWS</button>
+                        <button class="btn btn-primary">React.js</button>
+                        <button class="btn btn-primary">FireBase</button>
+                        <button class="btn btn-primary">Redux</button>
+
+
+                    </div>
+
+                </div>
+                <div class="tools my-4">
+                    <h4>Tools: </h4>
+                    <div class="my-2 d-flex flex-wrap gap-3 ms-4">
+                        <button class="btn btn-primary">VS CODE</button>
+                        <button class="btn btn-primary">Git</button>
+                        <button class="btn btn-primary">GitHub</button>
+                        <button class="btn btn-primary">DevTools</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="education-section text-center col-12 col-lg-6 mt-4 my-lg-auto">
+                <h1 style="color:aqua;">My Education</h1>
+                <p>Diploma in Computer Science,<br> Shariatpur Polytechnic Institute <br>
+                    (2023-2024)</p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+
+    <section class="contact-section container my-5">
+        <h1 class="text-center">Contact With Me </h1>
+        <div class="from-item border rounded p-5 mx-auto">
+            <form action="#">
+                <div class="mb-3">
+                    <input type="text" class="form-control" placeholder="Please type your Name" aria-label="First name">
+                </div>
+
+                <div class="mb-3">
+                    <input type="email" class="form-control" id="exampleFormControlInput1"
+                        placeholder="Please type your Email">
+                </div>
+
+                <div class="mb-3">
+                    <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"
+                        placeholder="Type Message here"></textarea>
+                </div>
+                <button class="btn btn-primary" style="background-color: #6C757D; color: #00FFFF;">Send</button>
+            </form>
+
+
+        </div>
+
+    </section>
+    <hr class=" border   opacity-100">
+    <!-- Footer Section -->
+    <footer class="mt-5">
+
+        <div class="text-center">
+            <p>Copyright © 2026 | mehadi hasan <br>
+                Dhaka, Bangladesh
+            </p>
+
+            <div class="contact-logo  text-center d-flex justify-content-center  gap-4">
+                <a target="_blank" href="https://github.com/mehadi977">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a target="_blank" href="https://www.linkedin.com/in/md-mehadi-hasan-3558aa437/">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a target="_blank" href="https://www.youtube.com/">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
